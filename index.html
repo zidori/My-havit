@@ -26,12 +26,12 @@ input{font:inherit;border:1px solid #dce7ee;border-radius:12px;padding:12px;min-
 <body>
 <main>
 <header class="top"><div><div class="brand">MY HABIT</div><div class="tag">Little steps, big changes ✨</div></div><div class="crown">♛</div></header>
-<nav><button id="tabHabits" class="active">🐾 습관 체크</button><button id="tabStats">⭐ 성장 기록</button></nav>
+<nav><button id="tabHabits" class="active">🐾 습관 체크</button><button id="tabStats">⭐ 기록</button></nav>
 <section id="habitsPage">
  <div class="card">
   <div class="row between"><div class="title">날짜별 습관 체크</div><span class="muted" id="doneLabel">0 / 0 완료</span></div>
   <div class="datebar"><button id="prevDay">‹</button><b id="dateLabel"></b><button id="nextDay">›</button></div>
-  <input id="datePicker" type="date" style="width:100%;margin-bottom:7px">
+  <input id="datePicker" type="date" style="width:80%;margin-bottom:7px">
   <div class="progress"><span id="progressBar" style="width:0%"></span></div>
   <div id="habitList"></div>
   <div class="row" style="margin-top:14px"><input id="newHabit" maxlength="60" placeholder="새로운 습관 이름"><button id="addHabit" class="primary">추가</button></div>
