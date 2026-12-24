@@ -1,11 +1,11 @@
 MY HABIT - iPhone 설치 안내
 
-이 폴더는 iPhone 홈 화면에 추가할 수 있는 PWA(웹 앱) 파일입니다.
+이 폴더는 날짜 선택 상자를 카드 안에서 가로 정중앙에 맞추고 흰색 배경으로 수정한 MY HABIT PWA 파일입니다.
 습관 목록과 날짜별 체크 기록은 브라우저의 localStorage에 저장됩니다.
 습관을 목록에서 삭제해도 기존 날짜 기록은 보존됩니다.
 
 중요: iPhone 홈 화면 설치와 오프라인 캐시를 사용하려면 HTTPS 주소로 웹에 게시해야 합니다.
-ZIP 파일을 GitHub Pages 또는 Netlify 등에 올려 HTTPS 주소를 만든 뒤 진행하세요.
+ZIP 파일 자체를 저장소에 올리는 것이 아니라, 압축을 푼 뒤 안에 있는 6개 파일(index.html, manifest.webmanifest, sw.js, README.txt, icon-192.png, icon-512.png)을 GitHub 저장소의 최상위(root)에 업로드하고 기존 파일을 덮어써야 합니다. 이번 버전은 서비스워커 캐시를 v3로 변경해 이전 화면이 남는 문제도 줄였습니다.
 
 iPhone 설치:
 1. Safari에서 게시된 HTTPS 주소를 엽니다.
